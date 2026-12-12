@@ -1,0 +1,1 @@
+export type Artwork={id:number;title:string;creator:string;date?:string;medium?:string;description?:string;imageUrl?:string};
